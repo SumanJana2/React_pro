@@ -1,0 +1,61 @@
+{
+    "employee" : [
+  {
+    "id": 1,
+    "name": "Suman jana",
+    "location" : "Australia",
+    "salary" : "1424560",
+    "department_name" : "Sales"
+  },
+  {
+    "id": 2,
+    "name": "Kaustub Maran Rathore",
+    "location" : "India",
+    "salary" : "1456789",
+    "department_name" : "Marketing"
+  },
+  {
+    "id": 3,
+    "name": "Superman",
+    "location" : "India",
+    "salary" : "1003456",
+    "department_name" : "IT"
+  },
+  {
+    "id": 4,
+    "name": "Kevin Pieterson",
+    "location" : "London",
+    "salary" : "1356790",
+    "department_name" : "IT"
+  },
+  {
+    "id": 5,
+    "name": "Hania amir",
+    "location" : "London",
+    "salary" : "1534278",
+    "department_name" : "Marketing"
+  },
+  {
+    "id": 6,
+    "name": "Quinton DE",
+    "location" : "USA",
+    "salary" : "1340056",
+    "department_name" : "Sales"
+  },
+  {
+    "id": 7,
+    "name": "Akansh Singh",
+    "location" : "India",
+    "salary" : "1400005",
+    "department_name" : "IT"
+  },
+  {
+    "id": 8,
+    "name": "Karl Singh",
+    "location" : "USA",
+    "salary" : "1243567",
+    "department_name" : "Sales"
+  }
+ 
+]
+}
